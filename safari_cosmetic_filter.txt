@@ -1,6 +1,6 @@
 ! Title: Safari Cosmetic (No AdGuard Duplicates)
-! Updated: 2026-12-14 18:47:50
-! Косметических правил: 52123
+! Updated: 2026-12-15 22:48:40
+! Косметических правил: 52130
 
 *###credential_picker_iframe
 *###target.pk-page-ready > #sales-banner
@@ -1441,7 +1441,7 @@ acc.cv.ua,pogliad.ua##.headermenusocial
 acce.es,aceitessatunion.com,aiconsultores.com,akaanseutu.fi,apogeeagency.com,arabesque-formation.org,aspock.com,beerballer.com,campergarage.es,cometh-consulting.com,dake.es,etbygg.com,fantasyfootballgeek.co.uk,focusonreproduction.eu,frissebips.nl,garcia-ibanez.com,ibomair.com,juomaposti.fi,krampouz.com,lempaala.ideapark.fi,lvs.fi,napos.cz,omviajesyrelatos.com,opendoors.fi,openfoam.org,orivedensanomat.fi,pirmediat.fi,productosmanchegos.es,produx.ch,raypa.com,scholtenswerkplek.nl,shl.fi,ttisi.nl,varcevanje-energije.si,ylojarvenuutiset.fi##+js(set-cookie, cmplz_banner-status, dismissed)
 accenture.com##.cookie-nav
 accessibilitacentristorici.it###htmlbox_div1
-accessnow.org,al-watan.com,appdate.lk,brevzin.github.io,coinedcuisine.com,datamation.com,duhuliye.com,enotecapirovano.com,internetdrogist.nl,krdb.com,leakedzone.com,manhwabtt.cc,neue-impulse-verlag.de,partijvoorzeeland.nl,qatar-tribune.com,qualisseg.com.br,rbatv.com.br,sandordargo.com,sfu.ca,slocounty.ca.gov,sportando.basketball,tagliapasta.com,tfn.scot,volexity.com###back-to-top
+accessnow.org,al-watan.com,appdate.lk,brevzin.github.io,coinedcuisine.com,datamation.com,duhuliye.com,enotecapirovano.com,internetdrogist.nl,krdb.com,leakedzone.com,manhwabtt.cc,neue-impulse-verlag.de,news.med.miami.edu,partijvoorzeeland.nl,qatar-tribune.com,qualisseg.com.br,rbatv.com.br,sandordargo.com,sfu.ca,slocounty.ca.gov,sportando.basketball,tagliapasta.com,tfn.scot,volexity.com###back-to-top
 accessnow.org,gwaramedia.com,marqueesportsnetwork.com##.addtoany_shortcode
 accessoires-asus.com###retourHaut
 accessonline.com##.header__social-search__icons
@@ -2644,6 +2644,10 @@ alliptvlinks.com##+js(aeld, load, ads)
 alliptvlinks.com##+js(aopr, eazy_ad_unblocker)
 alliptvlinks.com##+js(no-xhr-if, /doubleclick|googlesyndication/, length:10)
 alliptvlinks.com##body:style(overflow: auto !important)
+allisonargueworker.com,arianathankspecial.com,ashleyhardat.com,bryantenunder.com,caseyseemavoid.com,caseyimpactstation.com,charlessheimprove.com,charlestoughrace.com,christopheruntilpoint.com,claireguessthousand.com,derricknationtop.com,dianaavoidthey.com,ellenpoliticalfollow.com,ericeastweight.com,eugenemakedraw.com,garylargeavailable.com,heatherwholeinvolve.com,ianrequireadult.com,jamesbornmain.com,jamespatterncamera.com,jeanprofessorcentral.com,jefferycontrolmodel.com,jennifereconomicgive.com,jeremyparticipantanything.com,jessicachoosemake.com,jessicaclearout.com,jessicayeahcatch.com,jilliandescribecompany.com,johnbeyondnation.com,johnfullwonder.com,juliaeachsomeone.com,juliewomanwish.com,katherineschoolphone.com,kathyinformationwhether.com,kellywhatcould.com,lancewhosedifficult.com,lauradaydo.com,lindalastattack.com,loritrainingstate.com,marissasharecareer.com,maryspecialwatch.com,matthewhotelscience.com,megankiddifference.com,mikaylaarealike.com,nicolehappyoutside.com,pamelachangemission.com,rebeccacostthousand.com,rebeccapracticeloss.com,richardquestionbuilding.com,shanelocaldog.com,shannoncoldalready.com,stevenfamilyedge.com,susanexpectcare.com,teresapoliticallearn.com,timmaybealready.com,tracylocalschool.com,vickisaveworker.com,voe.sx,walterprettytheir.com##+js(acs, WebAssembly, atob)
+allisonargueworker.com,arianathankspecial.com,ashleyhardat.com,bryantenunder.com,caseyseemavoid.com,caseyimpactstation.com,charlessheimprove.com,charlestoughrace.com,christopheruntilpoint.com,claireguessthousand.com,derricknationtop.com,dianaavoidthey.com,ellenpoliticalfollow.com,ericeastweight.com,eugenemakedraw.com,garylargeavailable.com,heatherwholeinvolve.com,ianrequireadult.com,jamesbornmain.com,jamespatterncamera.com,jeanprofessorcentral.com,jefferycontrolmodel.com,jennifereconomicgive.com,jeremyparticipantanything.com,jessicachoosemake.com,jessicaclearout.com,jessicayeahcatch.com,jilliandescribecompany.com,johnbeyondnation.com,johnfullwonder.com,juliaeachsomeone.com,juliewomanwish.com,katherineschoolphone.com,kathyinformationwhether.com,kellywhatcould.com,lancewhosedifficult.com,lauradaydo.com,lindalastattack.com,loritrainingstate.com,marissasharecareer.com,maryspecialwatch.com,matthewhotelscience.com,megankiddifference.com,mikaylaarealike.com,nicolehappyoutside.com,pamelachangemission.com,rebeccacostthousand.com,rebeccapracticeloss.com,richardquestionbuilding.com,shanelocaldog.com,shannoncoldalready.com,stevenfamilyedge.com,susanexpectcare.com,teresapoliticallearn.com,timmaybealready.com,tracylocalschool.com,vickisaveworker.com,voe.sx,walterprettytheir.com##+js(acs, globalThis, break;case)
+allisonargueworker.com,arianathankspecial.com,ashleyhardat.com,bryantenunder.com,caseyseemavoid.com,caseyimpactstation.com,charlessheimprove.com,charlestoughrace.com,christopheruntilpoint.com,claireguessthousand.com,derricknationtop.com,dianaavoidthey.com,ellenpoliticalfollow.com,ericeastweight.com,eugenemakedraw.com,garylargeavailable.com,heatherwholeinvolve.com,ianrequireadult.com,jamesbornmain.com,jamespatterncamera.com,jeanprofessorcentral.com,jefferycontrolmodel.com,jennifereconomicgive.com,jeremyparticipantanything.com,jessicachoosemake.com,jessicaclearout.com,jessicayeahcatch.com,jilliandescribecompany.com,johnbeyondnation.com,johnfullwonder.com,juliaeachsomeone.com,juliewomanwish.com,katherineschoolphone.com,kathyinformationwhether.com,kellywhatcould.com,lancewhosedifficult.com,lauradaydo.com,lindalastattack.com,loritrainingstate.com,marissasharecareer.com,maryspecialwatch.com,matthewhotelscience.com,megankiddifference.com,mikaylaarealike.com,nicolehappyoutside.com,pamelachangemission.com,rebeccacostthousand.com,rebeccapracticeloss.com,richardquestionbuilding.com,shanelocaldog.com,shannoncoldalready.com,stevenfamilyedge.com,susanexpectcare.com,teresapoliticallearn.com,timmaybealready.com,tracylocalschool.com,vickisaveworker.com,voe.sx,walterprettytheir.com##+js(nowoif)
+allisonargueworker.com,arianathankspecial.com,ashleyhardat.com,bryantenunder.com,caseyseemavoid.com,caseyimpactstation.com,charlessheimprove.com,charlestoughrace.com,christopheruntilpoint.com,claireguessthousand.com,derricknationtop.com,dianaavoidthey.com,ellenpoliticalfollow.com,ericeastweight.com,eugenemakedraw.com,garylargeavailable.com,heatherwholeinvolve.com,ianrequireadult.com,jamesbornmain.com,jamespatterncamera.com,jeanprofessorcentral.com,jefferycontrolmodel.com,jennifereconomicgive.com,jeremyparticipantanything.com,jessicachoosemake.com,jessicaclearout.com,jessicayeahcatch.com,jilliandescribecompany.com,johnbeyondnation.com,johnfullwonder.com,juliaeachsomeone.com,juliewomanwish.com,katherineschoolphone.com,kathyinformationwhether.com,kellywhatcould.com,lancewhosedifficult.com,lauradaydo.com,lindalastattack.com,loritrainingstate.com,marissasharecareer.com,maryspecialwatch.com,matthewhotelscience.com,megankiddifference.com,mikaylaarealike.com,nicolehappyoutside.com,pamelachangemission.com,rebeccacostthousand.com,rebeccapracticeloss.com,richardquestionbuilding.com,shanelocaldog.com,shannoncoldalready.com,stevenfamilyedge.com,susanexpectcare.com,teresapoliticallearn.com,timmaybealready.com,tracylocalschool.com,vickisaveworker.com,voe.sx,walterprettytheir.com##+js(set, console.clear, undefined)
 allkey.org#?#.sidebar .widget_custom_html:-abp-has([href^="https://t.me/"])
 allkeyshop.com,largus.fr##.social-btns
 allkpop.com##+js(set, isal, true)
@@ -4057,10 +4061,6 @@ argusdelassurance.com##.editoSocialBar
 arhivanalitika.hr###cookie
 arhplyrics.in##+js(nano-sib)
 arhplyrics.in##+js(no-fetch-if, googlesyndication)
-arianathankspecial.com,ashleyhardat.com,bryantenunder.com,caseyseemavoid.com,caseyimpactstation.com,charlessheimprove.com,charlestoughrace.com,christopheruntilpoint.com,claireguessthousand.com,derricknationtop.com,dianaavoidthey.com,ellenpoliticalfollow.com,ericeastweight.com,eugenemakedraw.com,garylargeavailable.com,heatherwholeinvolve.com,ianrequireadult.com,jamesbornmain.com,jamespatterncamera.com,jeanprofessorcentral.com,jefferycontrolmodel.com,jennifereconomicgive.com,jeremyparticipantanything.com,jessicachoosemake.com,jessicaclearout.com,jessicayeahcatch.com,jilliandescribecompany.com,johnbeyondnation.com,johnfullwonder.com,juliaeachsomeone.com,juliewomanwish.com,katherineschoolphone.com,kathyinformationwhether.com,kellywhatcould.com,lancewhosedifficult.com,lauradaydo.com,lindalastattack.com,loritrainingstate.com,marissasharecareer.com,maryspecialwatch.com,matthewhotelscience.com,megankiddifference.com,mikaylaarealike.com,nicolehappyoutside.com,pamelachangemission.com,rebeccacostthousand.com,rebeccapracticeloss.com,richardquestionbuilding.com,shanelocaldog.com,shannoncoldalready.com,stevenfamilyedge.com,susanexpectcare.com,teresapoliticallearn.com,timmaybealready.com,tracylocalschool.com,vickisaveworker.com,voe.sx,walterprettytheir.com##+js(acs, WebAssembly, atob)
-arianathankspecial.com,ashleyhardat.com,bryantenunder.com,caseyseemavoid.com,caseyimpactstation.com,charlessheimprove.com,charlestoughrace.com,christopheruntilpoint.com,claireguessthousand.com,derricknationtop.com,dianaavoidthey.com,ellenpoliticalfollow.com,ericeastweight.com,eugenemakedraw.com,garylargeavailable.com,heatherwholeinvolve.com,ianrequireadult.com,jamesbornmain.com,jamespatterncamera.com,jeanprofessorcentral.com,jefferycontrolmodel.com,jennifereconomicgive.com,jeremyparticipantanything.com,jessicachoosemake.com,jessicaclearout.com,jessicayeahcatch.com,jilliandescribecompany.com,johnbeyondnation.com,johnfullwonder.com,juliaeachsomeone.com,juliewomanwish.com,katherineschoolphone.com,kathyinformationwhether.com,kellywhatcould.com,lancewhosedifficult.com,lauradaydo.com,lindalastattack.com,loritrainingstate.com,marissasharecareer.com,maryspecialwatch.com,matthewhotelscience.com,megankiddifference.com,mikaylaarealike.com,nicolehappyoutside.com,pamelachangemission.com,rebeccacostthousand.com,rebeccapracticeloss.com,richardquestionbuilding.com,shanelocaldog.com,shannoncoldalready.com,stevenfamilyedge.com,susanexpectcare.com,teresapoliticallearn.com,timmaybealready.com,tracylocalschool.com,vickisaveworker.com,voe.sx,walterprettytheir.com##+js(acs, globalThis, break;case)
-arianathankspecial.com,ashleyhardat.com,bryantenunder.com,caseyseemavoid.com,caseyimpactstation.com,charlessheimprove.com,charlestoughrace.com,christopheruntilpoint.com,claireguessthousand.com,derricknationtop.com,dianaavoidthey.com,ellenpoliticalfollow.com,ericeastweight.com,eugenemakedraw.com,garylargeavailable.com,heatherwholeinvolve.com,ianrequireadult.com,jamesbornmain.com,jamespatterncamera.com,jeanprofessorcentral.com,jefferycontrolmodel.com,jennifereconomicgive.com,jeremyparticipantanything.com,jessicachoosemake.com,jessicaclearout.com,jessicayeahcatch.com,jilliandescribecompany.com,johnbeyondnation.com,johnfullwonder.com,juliaeachsomeone.com,juliewomanwish.com,katherineschoolphone.com,kathyinformationwhether.com,kellywhatcould.com,lancewhosedifficult.com,lauradaydo.com,lindalastattack.com,loritrainingstate.com,marissasharecareer.com,maryspecialwatch.com,matthewhotelscience.com,megankiddifference.com,mikaylaarealike.com,nicolehappyoutside.com,pamelachangemission.com,rebeccacostthousand.com,rebeccapracticeloss.com,richardquestionbuilding.com,shanelocaldog.com,shannoncoldalready.com,stevenfamilyedge.com,susanexpectcare.com,teresapoliticallearn.com,timmaybealready.com,tracylocalschool.com,vickisaveworker.com,voe.sx,walterprettytheir.com##+js(nowoif)
-arianathankspecial.com,ashleyhardat.com,bryantenunder.com,caseyseemavoid.com,caseyimpactstation.com,charlessheimprove.com,charlestoughrace.com,christopheruntilpoint.com,claireguessthousand.com,derricknationtop.com,dianaavoidthey.com,ellenpoliticalfollow.com,ericeastweight.com,eugenemakedraw.com,garylargeavailable.com,heatherwholeinvolve.com,ianrequireadult.com,jamesbornmain.com,jamespatterncamera.com,jeanprofessorcentral.com,jefferycontrolmodel.com,jennifereconomicgive.com,jeremyparticipantanything.com,jessicachoosemake.com,jessicaclearout.com,jessicayeahcatch.com,jilliandescribecompany.com,johnbeyondnation.com,johnfullwonder.com,juliaeachsomeone.com,juliewomanwish.com,katherineschoolphone.com,kathyinformationwhether.com,kellywhatcould.com,lancewhosedifficult.com,lauradaydo.com,lindalastattack.com,loritrainingstate.com,marissasharecareer.com,maryspecialwatch.com,matthewhotelscience.com,megankiddifference.com,mikaylaarealike.com,nicolehappyoutside.com,pamelachangemission.com,rebeccacostthousand.com,rebeccapracticeloss.com,richardquestionbuilding.com,shanelocaldog.com,shannoncoldalready.com,stevenfamilyedge.com,susanexpectcare.com,teresapoliticallearn.com,timmaybealready.com,tracylocalschool.com,vickisaveworker.com,voe.sx,walterprettytheir.com##+js(set, console.clear, undefined)
 ariase.com##+js(rmnt, script, dataLayer)
 ariase.com##.c-pub-header
 ariaspa.it###cookieAria
@@ -10096,7 +10096,6 @@ comment-economiser.fr###simplemodal-container
 comment-economiser.fr###simplemodal-overlay
 commentcoder.com##div[class*="gdpr__Modal"]
 comments.rambler.ru##[data-comments*="share_popup"]
-comments.ua##.article-footer-meta__share
 comments.ua##.footer__actions-social
 comments.ua##.header__actions-social
 comments.ua##.header__actions-youtube
@@ -18148,7 +18147,6 @@ gamefreak.gr##.notification-wrapper
 gamefront.com##+js(acs, $, AdBlock)
 gamefront.com##+js(nano-stb, , 10000)
 gamegpu.com##.uk-float-right > .uk-panel a[href^="https://"] > img
-gamegpu.com##.vendor-banner-container
 gamegpu.com##article table[style="margin-left: auto; margin-right: auto;"]
 gamegpu.com##p > a[href^="https://t.me/"] > img[alt*="telegram"]
 gamegpu.com##p > a[href^="https://t.me/"] > span
@@ -20809,7 +20807,6 @@ hibiki-radio.jp##+js(aeld, contextmenu)
 hibiki-radio.jp##body:style(-webkit-user-select:auto !important; -webkit-touch-callout: default !important;)
 hibiny.ru##.box-right-apps
 hibiny.ru##.box-social_nets
-hibiny.ru##.lenta_pca
 hibiny.ru,nn.ru###cookie-consent
 hiboox.fr##body > div[id*="cookie"]
 hidan.co,hidan.sh##+js(nowoif, !hidan.sh)
@@ -21723,7 +21720,6 @@ icims.com###multy-lang-betanotifier
 ickonic.com##+js(set-local-storage-item, consentMode, 1)
 iclarified.com##.article_footer
 iclarified.com##.pushmodal
-iclnoticias.com.br##.alerts-call
 ico.org.uk###button-top
 icomjapan.com###cookie
 iconicblogger.com###wpsafe-link:others()
@@ -22696,13 +22692,21 @@ intercelestial.com##+js(trusted-override-element-method, HTMLAnchorElement.proto
 intercelestial.com##+js(trusted-suppress-native-method, EventTarget.prototype.dispatchEvent, click|mousedown|pointerdown|touchstart, prevent)
 intercelestial.com##a[target="_blank"][style*="position"][rel]
 intercelestial.com#@#+js(adjust-setTimeout, '', *, 0.1)
-intercelestial.com,pahe.plus##+js(rmnt, #text, /[a-zA-Z0-9\-\_]{1000\,}/)
+intercelestial.com,pahe.plus##+js(aeld, error, getPropertyValue)
 intercelestial.com,pahe.plus##+js(rmnt, script, /[a-zA-Z0-9]{500}/)
-intercelestial.com,pahe.plus##+js(rmnt, script, /_0x|-0x|0x1|duckduckbot|\'parentNode\'|\'apply\'|MpVjXvCFNKoeuUfU|isFinite|\]\[\|ABCDEFGHIJKLMNOPQRSTUVWXYZ234567|delete window|\>\>\>|eval|Uint8Array\'|getResponseHeader|parentNode/)
+intercelestial.com,pahe.plus##+js(rmnt, script, /_0x|-0x|0x1|duckduckbot|decodeURIComponent|getAttribute|innerHTML\;|parentNode|removeChild|insertBefore|TextDecoder|Int8Array|\(window\)|contact-form-|isFinite|getResponseHeader|atob|while|charCodeAt|stylesheet|firstChild/)
+intercelestial.com,pahe.plus##+js(trusted-override-element-method, EventTarget.prototype.dispatchEvent, a[target="_blank"]\, area[target="_blank"])
+intercelestial.com,pahe.plus##+js(trusted-override-element-method, HTMLElement.prototype.click, a[target="_blank"]\, area[target="_blank"])
+intercelestial.com,pahe.plus##+js(trusted-override-element-method, HTMLFormElement.prototype.requestSubmit, form[target="_blank"])
+intercelestial.com,pahe.plus##+js(trusted-override-element-method, HTMLFormElement.prototype.submit, form[target="_blank"])
+intercelestial.com,pahe.plus##+js(trusted-prevent-dom-bypass, Element.prototype.append, HTMLFormElement.prototype.submit HTMLFormElement.prototype.requestSubmit)
+intercelestial.com,pahe.plus##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, HTMLFormElement.prototype.submit HTMLFormElement.prototype.requestSubmit)
+intercelestial.com,pahe.plus##+js(trusted-suppress-native-method, Document.prototype.createElementNS, /^/|/^area$/, abort)
+intercelestial.com,pahe.plus##+js(trusted-suppress-native-method, Document.prototype.createEvent, /^MouseEvents?$/, abort)
 intercelestial.com,pahe.plus##+js(trusted-suppress-native-method, MouseEvent, /^click$/, abort)
+intercelestial.com,pahe.plus##+js(trusted-suppress-native-method, PointerEvent, /^click$/, abort)
+intercelestial.com,pahe.plus##^meta[name]
 intercelestial.com,pahe.plus##^script:has-text(/window\.__(?:s[a-z0-9]*|p[0-9]+)=/)
-intercelestial.com,pahe.plus##^script:min-text-length(12500)
-intercelestial.com,pahe.plus##^template:min-text-length(12500)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.after, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.append, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.before, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
@@ -24762,10 +24766,7 @@ kn.nl##.c-content-footer__socials
 knaf.nl###cp-wrap
 knewz.com###forms-block_ee1e843a9348070a466c6e3f908c9703
 knewz.com,politico.eu,revolvermag.com##.social-items
-kniazha.ua##.cookietxt
 kniga-online.com##.side-box.tabs-box
-knigavuhe.org##+js(remove-node-text, script, "Shadow)
-knigavuhe.org##.-recreativ
 knigavuhe.org##.right_panel > .index_social_block ~ .index_social_block
 knigogid.ru##.b-cookie
 knijky.ru##.region-content > #block-system-main ~ .block
@@ -25681,6 +25682,7 @@ leafly.com##+js(set-local-storage-item, viewedCookieConsent, true)
 leagle.com##.sm-btns
 league-funny.com##[id^="div-gpt-ad-"]
 leagueofgraphs.com##+js(nostif, adblock)
+leagueofgraphs.com##+js(rmnt, script, lolgAdblockWall)
 leagueofgraphs.com##.adbox
 leagueoflegends.com##.riotbar-alert
 leak.sx,paste.bin.sx##.tw_float_ads_main_Wrap_Both
@@ -26561,19 +26563,33 @@ livejapaneseporn.com##body > div > div > aside[class]
 livejournal.com###ljlive
 livejournal.com##+js(href-sanitizer, a[href^="https://www.livejournal.com/away?to="], ?to)
 livejournal.com##+js(no-xhr-if, livejournal.com/video/check?recordId=)
+livejournal.com##.aentry-interaction-bar__share
 livejournal.com##.b-fader
 livejournal.com##.cat-widget__card-wrap--selfpromo
 livejournal.com##.customPinterestHoverSaveButton
 livejournal.com##.post-card--selfpromo
+livejournal.com##.rb-footer__social
+livejournal.com##.rb-notices
+livejournal.com##.rb-post__after-banner
+livejournal.com##.rb-post__aside-banner
 livejournal.com##.s-ljvideo
 livejournal.com##.stories__promo
+livejournal.com##[aria-label="Поделиться"]
+livejournal.com##[aria-label="Уведомление об использовании cookie"]
 livejournal.com##[cookies-alert]
 livejournal.com##[data-rd-type="rd-post-view-social"]
 livejournal.com##[medius-subscribe]
 livejournal.com##article[class*="entryunit--feedpromo"]
 livejournal.com##article[id^="b-friendstimes-item-ad-"]
+livejournal.com##div[class$="_banner"]
+livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
+livejournal.com##div[class*="_ad "][class$="_ad"]
+livejournal.com##div[class*="_ad "][class*="vertical"]
+livejournal.com##div[class*="_billboard"]
+livejournal.com##div[data-ad-anchor]
 livejournal.com##div[lj-widget-promo]
 livejournal.com##div[ng-if="popupCtrl.shouldShow"]
+livejournal.com##div[style^="--ad-groove"]
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##+js(abort-on-property-read, Object.prototype._getBanner)
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##.b-discoverytimes-wrapper
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##.main-footer__apps
@@ -30021,7 +30037,6 @@ mujnuz.cz##div[id*="cookie-modal"]
 mulesoft.com##.gdpr-row, .gdpr.show
 mulinobianco.it##.mb_cookie
 mullgs.se##+js(set-cookie, cc-accepted, 2)
-mult-fan.tv###RKN
 mult-fan.tv###noVip
 mult-fan.tv###request
 mult-fan.tv##.panel_vipka
@@ -34306,7 +34321,7 @@ pinterest.*##[data-test-giftwrap]
 pinterest.*##div[class="Closeup__wrapper"] > div > div[style^="cursor: default"]
 pinterest.*##div[class="GrowthUnauthPinImage__imageDim"]
 pinterest.com##+js(edit-inbound-object, Object.getPrototypeOf, 0, .payload.response.resource_response.data.*[?.is_promoted==true])
-pinterest.com##+js(json-edit, '$..data.*[?@./^[a-z0-9]{8}$/=/^[+\/\w-]{2800,}/]')
+pinterest.com##+js(edit-outbound-object, Array.prototype.filter, $.*[?.is_promoted==true])
 pinterest.com##+js(json-edit, ..data.*[?.story_pin_data.has_affiliate_products==true])
 pinterest.com##+js(trusted-rpfr, '/\{"node":\{"__typename":"Pin"[^}]+"board":\{[^}]+"owner":\{[^}]+\}[^}]+\}[^}]+"isPromoted":true.+?"cursor":null\},/g', '', /stream)
 pinterest.com##a[href*="&epik="]:upward([data-grid-item])
@@ -38125,7 +38140,6 @@ russian-sex.me##.icon-top
 russian7.ru##.topSoc
 russianfood.com###memo
 russianfood.com##.banner
-russianfood.com##img[src*="/images/blg."]
 russianpost.ru###service_column a > img[src^="/?action=getimage&attachmentid="]
 russianpost.ru##table[width="816"] > tbody > tr:first-child + tr
 russiatoday.ru##.article__share_article-page
@@ -40356,8 +40370,6 @@ snlookup.com##+js(rmnt, script, deblocker)
 snn-mn.ru##.inner > [class="widget widget_text"] + [class="widget widget_text"]
 snob.ru##.app-navbar__subscription
 snob.ru##.article-links-block
-snob.ru##.article__content__bottom-ad
-snob.ru##.in-content-ad-slot
 snocountry.com##.action
 snopes.com##+js(nostif, =>)
 snopes.com##+js(set-cookie, newsletter_signup_promo, true)
@@ -41216,6 +41228,8 @@ srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.appendChild, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.insertBefore, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.replaceChild, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body *:not(iframe):matches-css(position: fixed):matches-css(z-index: /^[1-9]\d{8,9}$/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body > :not(iframe)[style*="z-index: calc("]
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##iframe:is([aria-label="Notice"], [style*="2147483647"])
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##iframe:matches-css(position: fixed):matches-css(z-index: /^[1-9]\d{8,9}$/):remove()
 srnnews.com##.followBox
@@ -41972,7 +41986,6 @@ sulasok.*,sulasokvids.net##+js(acs, Date.now, shouldRun)
 sulasok.*,sulasokvids.net##.floating-banner
 sulasokvid.icu,sulasok.mom###gate-layer
 sulasokvid.icu,sulasok.mom##+js(nowoif)
-sulpanaro.net#@#div[class^="sulpa-"]
 sumax43.autos##+js(trusted-set-cookie, lastClicked, 9999999999999)
 sumcumo.com##.cookies
 sumikai.com##.td-pb-span8:style(width: 100% !important;)
@@ -44941,6 +44954,7 @@ tralhasvarias.blogspot.com##.cellAd
 trancehost.com##+js(aost, document.getElementById, adsBlocked)
 trangchu.news##+js(no-xhr-if, /doubleclick|googlesyndication/)
 trangchu.news##+js(rmnt, script, deblocker)
+tranimaci.com##+js(trusted-replace-argument, JSON.parse, 0, repl:/"preRollAds":/"noPreRollAds":/, condition, preRollAds)
 tranimeizle.*##.advertisement
 tranimeizle.*##a[href^="https://cutt.ly/"]
 tranimeizle.*##body .video-ad-top:style(display: block !important;)
@@ -45738,10 +45752,10 @@ twitter.com,x.com##[data-testid="primaryColumn"] [data-testid="cellInnerDiv"] > 
 twitter.com,x.com##aside[role="complementary"]:has(> a[href="/i/premium_sign_up"])
 twitter.com,x.com##div[data-testid="profileAnalyticsUpsell"]
 twitter.com,x.com##div[data-testid="verified_profile_upsell"]
-twitter.com,x.com,~platform.twitter.com##+js(json-prune, data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.content.promotedMetadata)
-twitter.com,x.com,~platform.twitter.com##+js(json-prune-fetch-response, data.*.home_timeline_urt.instructions.[].entries.[-].content.content.promotedMetadata, , propsToMatch, /Home)
-twitter.com,x.com,~platform.twitter.com##+js(json-prune-fetch-response, data.search_by_raw_query.search_timeline.timeline.instructions.[].entries.[-].content.content.promotedMetadata, , propsToMatch, /Search)
-twitter.com,x.com,~platform.twitter.com##+js(json-prune-fetch-response, data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.content.promotedMetadata, , propsToMatch, /TweetDetail)
+twitter.com,x.com,~platform.twitter.com##+js(json-prune, data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.itemContent.promotedMetadata)
+twitter.com,x.com,~platform.twitter.com##+js(json-prune-fetch-response, data.*.home_timeline_urt.instructions.[].entries.[-].content.itemContent.promotedMetadata, , propsToMatch, /Home)
+twitter.com,x.com,~platform.twitter.com##+js(json-prune-fetch-response, data.search_by_raw_query.search_timeline.timeline.instructions.[].entries.[-].content.itemContent.promotedMetadata, , propsToMatch, /Search)
+twitter.com,x.com,~platform.twitter.com##+js(json-prune-fetch-response, data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.itemContent.promotedMetadata, , propsToMatch, /TweetDetail)
 twitter.com,x.com,~platform.twitter.com##+js(json-prune-xhr-response, data.home.home_timeline_urt.instructions.[].entries.[-].content.itemContent.promotedMetadata, , propsToMatch, url:/Home)
 twitter.com,x.com,~platform.twitter.com##+js(json-prune-xhr-response, data.immersiveMedia.timeline.instructions.[].entries.[-].content.itemContent.promotedMetadata, , propsToMatch, url:/ImmersiveMedia)
 twitter.com,x.com,~platform.twitter.com##+js(json-prune-xhr-response, data.search_by_raw_query.search_timeline.timeline.instructions.[].entries.[-].content.itemContent.promotedMetadata, , propsToMatch, url:/SearchTimeline)
@@ -46753,8 +46767,8 @@ variety.com##+js(href-sanitizer, a[href^="https://clicks.trx-hub.com/"][href*="b
 variety.com##+js(rmnt, script, admbenefits)
 variety.com##.admz
 variety.com##^html > head > link[rel="canonical"]:not([href*="/video/"]):upward(1) > script[src*="connatix"]
-varlamov.ru##.blog__footer_wrap:first-child
-varlamov.ru##.varlamovSocials
+varlamov.me##.bnr
+varlamov.me##.varlamovBanner
 varma.fi##+js(set-cookie, varmafi_mandatory, true)
 varma.fi##.ng-scope[ng-controller="CookieCtrl"]
 vas.com.pl##body > div:not([id]):not([class])
@@ -47605,7 +47619,7 @@ vk.com,vk.ru##div[role="feed"] > article > div:not([data-post-id]) > section
 vk.com,vk.ru##html[href-sanitizer] a[href*="/away.php?"][href*="to=http"]:style(pointer-events: none !important)
 vk.com,vk.ru##section[class*="RightBlockLayout__group"]
 vk.com,vk.ru##section[class*="vkitRecommendationBlock_"]
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
+vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 vk.com,vk.ru,vkvideo.ru###notifiers_wrap
 vk.com,vk.ru,vkvideo.ru###old_browser_wrap
 vk.com,vk.ru,vkvideo.ru##+js(href-sanitizer, a[href*="/away.php?"], ?to -uricomponent)
@@ -49084,8 +49098,6 @@ wolfgangkrebs.com##.elementor-popup-modal
 wolframalpha.com###__next > div > section:last-of-type
 wolfstream.*##+js(nowoif)
 wolkyshop.co.uk###wolkyshopCookieBar
-wolt.com#@#div:has(> div > div > div > div > div > div > p:has-text(Sponsored))
-wolt.com#@#div:has(> div > div > div > div > div > p:has-text(Sponsored))
 woltair.cz##+js(set-cookie, CM_BANNER, false)
 wolterskluwer.nl###udtCookiebox, #udtDark, #udtWhite
 wolterskluwer.pl###wk-brg-cookie-info
@@ -49544,7 +49556,6 @@ www.kinopoisk.ru###top > div[id][style^="height: 210px"]
 www.kinopoisk.ru###trailer-promo-block + [style^="min-width:"][style*="1px"]
 www.kinopoisk.ru##+js(abort-on-property-read, Object.prototype.bannerOptions)
 www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
-www.kinopoisk.ru##.adfox-slot
 www.kinopoisk.ru##.app div[class^="device"][class*=" page-main__content"]:style(background-color: black !important)
 www.kinopoisk.ru##.content-container_app-width_wide:style(max-width: 100% !important)
 www.kinopoisk.ru##.desktop-layout-with-sidebar__content > div[class][data-tid]:style(width: auto !important)
@@ -50603,14 +50614,11 @@ ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##div[id*="Images"] .SimpleSkeleton
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##div[id*="Images"] div[class*="_filled"][style^="max-width:"]
 ya.ru,yandex.by,yandex.kz,yandex.uz##.link-bro
 ya.ru,yandex.ru,yandex.*###distr-pcode-container
-ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
-ya.ru,yandex.ru,yandex.*##.DirectFeature
 ya.ru,yandex.ru,yandex.*##.DistrNav
 ya.ru,yandex.ru,yandex.*##.DistrPopup
 ya.ru,yandex.ru,yandex.*##.Distribution
 ya.ru,yandex.ru,yandex.*##.Distribution-Popup
 ya.ru,yandex.ru,yandex.*##.HeaderFormSearchThemesSection
-ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 ya.ru,yandex.ru,yandex.*##.dist-popup
 ya.ru,yandex.ru,yandex.*##.dist-stripe
 ya.ru,yandex.ru,yandex.*##.dist_action_extension
@@ -51088,6 +51096,7 @@ yummy-ani.me,yummyani.me##.player-alert-container
 yummy-ani.me,yummyani.me##aside .ban_ner
 yummy-ani.me,yummyani.me##aside > #recommends
 yummy-ani.me,yummyani.me##footer > .container > .one-block:first-child
+yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
 yumstories.com##+js(aopr, document.dispatchEvent)
 yunexpress.com##.Cookie-wrapper
 yunjiema.top##+js(rmnt, script, adb)
@@ -51386,9 +51395,7 @@ zmi.ck.ua#?#article > strong:-abp-has(> a[href^="https://t.me/"])
 zmotor.it###bannerC
 zn.ua##.content-btn.yellow
 zn.ua##.stream-page-show > .blue_stream
-zn.ua##.zn\:site-promo
 zn.ua##.zn\:site-social
-zn.ua##.zn\:site-social-box
 zn.ua##.zn\:site-youtube-box
 zn.ua##a[href$="/fond"]
 zn.ua##aside > .content-title:nth-child(-1n+5)
