@@ -1,6 +1,6 @@
 ! Title: Safari Cosmetic (No AdGuard Duplicates)
-! Updated: 2026-12-19 08:58:36
-! Косметических правил: 52230
+! Updated: 2026-12-20 09:08:00
+! Косметических правил: 52219
 
 *###credential_picker_iframe
 *###target.pk-page-ready > #sales-banner
@@ -1151,15 +1151,15 @@
 9gag.com##.open-in-app
 9gag.com##[id^="sidebar-stream-"] > h4:has-text(Advertisement)
 9gag.com##body:style(overflow: auto !important;)
-9gag.com,1000rr.net,adrenaline.com.br,akinator.com,and-more.co,animalia.bio,astro-seek.com,aternos.org,augustacrime.com,automobile-catalog.com,az-online.de,bab.la,babla.*,base64decode.org,boardingarea.com,buchstaben.com,calculatorsoup.com,canuckaudiomart.com,carsized.com,chamsko.pl,collinsdictionary.com,crosswordsolver.com,culturequizz.com,daveockop.com,dict.cc,dictionary.cambridge.org,dictionnaire.lerobert.com,divinedaolibrary.com,doviz.com,egitim.net.tr,eponuda.com,euronews.com,exceljet.net,express.co.uk,fandom.com,fossbytes.com,fr.de,freemcserver.net,game8.jp,gamewith.jp,gerbeaud.com,gezondnu.nl,girlschannel.net,happyinshape.com,hb-nippon.com,helpdeskgeek.com,hersfelder-zeitung.de,higherorlowergame.com,hna.de,hochi.news,hollywoodlife.com,houseandgarden.co,imagetotext.info,index.hr,infinitybuilds.gg,itavisen.no,izurvive.com,km77.com,kprofiles.com,kreuzwortraetsel.de,latlong.net,ldoceonline.com,lejdd.fr,livescience.com,looopings.nl,lootlemon.com,mamastar.jp,merinfo.se,merkur.de,minecraftskins.com,motorbikecatalog.com,motscroises.fr,mrexcel.com,murlok.io,myinstants.com,namemc.com,nemzetisport.hu,neopets.com,neoseeker.com,neowin.net,newatlas.com,nextchessmove.com,nikkansports.com,oeffnungszeitenbuch.de,onemileatatime.com,onlineradiobox.com,optionsprofitcalculator.com,oraridiapertura24.it,oxfordlearnersdictionaries.com,pakkotoisto.com,perezhilton.com,pinterpoin.com,pons.com,ppatour.com,razzball.com,relogioonline.com.br,reneweconomy.com.au,reverso.net,rotowire.com,saita-puls.com,satkurier.pl,scribd.com,sinemalar.com,skinmc.net,slate.com,slideshare.net,sms24.me,songfacts.com,the-crossword-solver.com,thelayoff.com,thetorquereport.com,thingiverse.com,timeful.app,torontosun.com,toyokeizai.net,travelingformiles.com,trilltrill.jp,tunebat.com,tvtv.ca,tvtv.us,ukaudiomart.com,unkrillion.io,urbandictionary.com,urldecoder.org,usaudiomart.com,vclock.com,watchdocumentaries.com,welt.de,willyweather.*,word-grabber.com,wordshake.com,wort-suchen.de,wykop.pl##^script[data-cfasync="false"][nowprocket]
+9gag.com,1000rr.net,adrenaline.com.br,akinator.com,and-more.co,animalia.bio,astro-seek.com,aternos.org,augustacrime.com,automobile-catalog.com,az-online.de,bab.la,babla.*,base64decode.org,boardingarea.com,buchstaben.com,calculatorsoup.com,canuckaudiomart.com,carsized.com,chamsko.pl,collinsdictionary.com,crosswordsolver.com,culturequizz.com,daveockop.com,dict.cc,dictionary.cambridge.org,dictionnaire.lerobert.com,divinedaolibrary.com,doviz.com,egitim.net.tr,eponuda.com,euronews.com,exceljet.net,express.co.uk,fandom.com,fossbytes.com,fr.de,freemcserver.net,game8.jp,gamewith.jp,gerbeaud.com,gezondnu.nl,girlschannel.net,happyinshape.com,hb-nippon.com,helpdeskgeek.com,hersfelder-zeitung.de,higherorlowergame.com,hna.de,hochi.news,hollywoodlife.com,houseandgarden.co,imagetotext.info,index.hr,infinitybuilds.gg,itavisen.no,izurvive.com,km77.com,kprofiles.com,kreuzwortraetsel.de,latlong.net,ldoceonline.com,lejdd.fr,livescience.com,looopings.nl,lootlemon.com,mamastar.jp,merinfo.se,merkur.de,minecraftskins.com,motorbikecatalog.com,motscroises.fr,mrexcel.com,murlok.io,myinstants.com,namemc.com,nemzetisport.hu,neopets.com,neoseeker.com,neowin.net,newatlas.com,nextchessmove.com,nikkansports.com,oeffnungszeitenbuch.de,onemileatatime.com,onlineradiobox.com,optionsprofitcalculator.com,oraridiapertura24.it,oxfordlearnersdictionaries.com,pakkotoisto.com,perezhilton.com,pinterpoin.com,pons.com,ppatour.com,procyclingstats.com,razzball.com,relogioonline.com.br,reneweconomy.com.au,reverso.net,rotowire.com,saita-puls.com,satkurier.pl,scribd.com,sinemalar.com,skinmc.net,slate.com,slideshare.net,sms24.me,songfacts.com,the-crossword-solver.com,thelayoff.com,thetorquereport.com,thingiverse.com,timeful.app,torontosun.com,toyokeizai.net,travelingformiles.com,trilltrill.jp,tunebat.com,tvtv.ca,tvtv.us,ukaudiomart.com,unkrillion.io,urbandictionary.com,urldecoder.org,usaudiomart.com,vclock.com,watchdocumentaries.com,welt.de,whattomine.com,willyweather.*,word-grabber.com,wordshake.com,wort-suchen.de,wykop.pl##^script[data-cfasync="false"][nowprocket]
 9gag.com,1000rr.net,animalia.bio,daveockop.com,doviz.com,looopings.nl,pakkotoisto.com,worldjournal.com##+js(rmnt, script, void 0||window\,)
 9gag.com,1000rr.net,animalia.bio,daveockop.com,doviz.com,looopings.nl,pakkotoisto.com,worldjournal.com##^script:has-text(void 0||window,)
-9gag.com,adrenaline.com.br,and-more.co,animalia.bio,astro-seek.com,augustacrime.com,autofrage.net,automobile-catalog.com,bab.la,babla.*,base64decode.org,boardingarea.com,buchstaben.com,businessua.com,calculatorsoup.com,canuckaudiomart.com,chamsko.pl,chloeting.com,collinsdictionary.com,computerfrage.net,convertcase.net,costcoinsider.com,crosswordsolver.com,culturequizz.com,daily.co.jp,daveockop.com,dict.cc,dictionary.cambridge.org,dictionnaire.lerobert.com,dnevnik.hr,doviz.com,egitim.net.tr,elnacional.cat,eponuda.com,euronews.com,exceljet.net,express.co.uk,fandom.com,finanzfrage.net,football-ukraine.com,fossbytes.com,freemcserver.net,game8.jp,gamebanana.com,gamewith.jp,gerbeaud.com,gesundheitsfrage.net,gezondnu.nl,girlschannel.net,glianec.com,greenwichmeantime.com,gutefrage.net,happyinshape.com,hb-nippon.com,helpdeskgeek.com,higherorlowergame.com,hk01.com,hna.de,hochi.news,hollywoodlife.com,houseandgarden.co,imagetotext.info,index.hr,infinityfree.com,inverse.com,itavisen.no,km77.com,kreuzwortraetsel.de,kurashiru.com,latlong.net,ldoceonline.com,leckerschmecker.me,lejdd.fr,lettersolver.com,liveandletsfly.com,livescience.com,looopings.nl,lootlemon.com,mamastar.jp,merinfo.se,moin.de,motorbikecatalog.com,motorradfrage.net,motscroises.fr,mrexcel.com,myinstants.com,namemc.com,natalie.mu,nemzetisport.hu,neoseeker.com,netflixlife.com,newatlas.com,nextchessmove.com,nikkansports.com,nouvelobs.com,oeffnungszeitenbuch.de,omnicalculator.com,onlineradiobox.com,onemileatatime.com,optionsprofitcalculator.com,oraridiapertura24.it,oricon.co.jp,oxfordlearnersdictionaries.com,pakkotoisto.com,perezhilton.com,picrew.me,pinterpoin.com,pons.com,popdaily.com.tw,reisefrage.net,reverso.net,rotowire.com,saita-puls.com,satkurier.pl,scribd.com,singjupost.com,skinmc.net,slideshare.net,sms24.me,songfacts.com,sourceforge.net,sportlerfrage.net,the-crossword-solver.com,thefirearmblog.com,thelayoff.com,thetorquereport.com,thetruthaboutcars.com,thingiverse.com,timeful.app,torontosun.com,toyokeizai.net,travelingformiles.com,trilltrill.jp,tunebat.com,tvtv.ca,tvtv.us,ukaudiomart.com,upgradedhome.com,urbandictionary.com,urldecoder.org,usaudiomart.com,watchdocumentaries.com,weatherzone.com.au,welt.de,willyweather.*,winfuture.de,winteriscoming.net,word-grabber.com,wordfinderx.com,wordshake.com,worldjournal.com,woxikon.de,wykop.pl,zekamashi.net##+js(trusted-replace-argument, Element.prototype.setAttribute, 1, , condition, '/error-report|new Promise|;await new|:\[?window|&&window,|void 0\]|location\.href|void 0\|\|window|,window,|void 0,window|,window\]|\)\.join\(String\.fromCharCode|adShieldError/')
-9gag.com,adrenaline.com.br,animalia.bio,augustacrime.com,automobile-catalog.com,base64decode.org,buchstaben.com,calculatorsoup.com,chamsko.pl,culturequizz.com,daveockop.com,dictionary.cambridge.org,doviz.com,eponuda.com,euronews.com,fandom.com,freemcserver.net,game8.jp,gamewith.jp,gerbeaud.com,greenwichmeantime.com,hb-nippon.com,higherorlowergame.com,hna.de,imagetotext.info,index.hr,itavisen.no,km77.com,latlong.net,livescience.com,looopings.nl,mamastar.jp,merinfo.se,motorbikecatalog.com,mrexcel.com,myinstants.com,namemc.com,nemzetisport.hu,nikkansports.com,onemileatatime.com,onlineradiobox.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,pakkotoisto.com,ppatour.com,reverso.net,satkurier.pl,scribd.com,skinmc.net,sms24.me,thetorquereport.com,thingiverse.com,timeful.app,tvtv.ca,tvtv.us,urbandictionary.com,urldecoder.org,welt.de,willyweather.*,wordshake.com,worldjournal.com,wykop.pl##^script[src*="html-load.com"]
-9gag.com,adrenaline.com.br,automobile-catalog.com,calculatorsoup.com,chamsko.pl,culturequizz.com,dictionary.cambridge.org,eponuda.com,euronews.com,fandom.com,game8.jp,gerbeaud.com,gutefrage.net,imagetotext.info,latlong.net,motorbikecatalog.com,myinstants.com,namemc.com,nikkansports.com,onemileatatime.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,satkurier.pl,thetorquereport.com,urbandictionary.com,welt.de,wordshake.com,wykop.pl##+js(rmnt, script, '/:\[?window,/')
-9gag.com,adrenaline.com.br,automobile-catalog.com,calculatorsoup.com,chamsko.pl,culturequizz.com,dictionary.cambridge.org,eponuda.com,euronews.com,fandom.com,game8.jp,gerbeaud.com,gutefrage.net,imagetotext.info,latlong.net,motorbikecatalog.com,myinstants.com,namemc.com,nikkansports.com,onemileatatime.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,satkurier.pl,thetorquereport.com,urbandictionary.com,welt.de,wordshake.com,wykop.pl##^script:has-text(/:\[?window,/)
+9gag.com,adrenaline.com.br,and-more.co,animalia.bio,astro-seek.com,augustacrime.com,autofrage.net,automobile-catalog.com,bab.la,babla.*,base64decode.org,boardingarea.com,buchstaben.com,businessua.com,calculatorsoup.com,canuckaudiomart.com,chamsko.pl,chloeting.com,collinsdictionary.com,computerfrage.net,convertcase.net,costcoinsider.com,crosswordsolver.com,culturequizz.com,daily.co.jp,daveockop.com,dict.cc,dictionary.cambridge.org,dictionnaire.lerobert.com,dnevnik.hr,doviz.com,egitim.net.tr,elnacional.cat,eponuda.com,euronews.com,exceljet.net,express.co.uk,fandom.com,finanzfrage.net,football-ukraine.com,fossbytes.com,freemcserver.net,game8.jp,gamebanana.com,gamewith.jp,gerbeaud.com,gesundheitsfrage.net,gezondnu.nl,girlschannel.net,glianec.com,greenwichmeantime.com,gutefrage.net,happyinshape.com,hb-nippon.com,helpdeskgeek.com,higherorlowergame.com,hk01.com,hna.de,hochi.news,hollywoodlife.com,houseandgarden.co,imagetotext.info,index.hr,infinityfree.com,inverse.com,itavisen.no,km77.com,kreuzwortraetsel.de,kurashiru.com,latlong.net,ldoceonline.com,leckerschmecker.me,lejdd.fr,lettersolver.com,liveandletsfly.com,livescience.com,looopings.nl,lootlemon.com,mamastar.jp,merinfo.se,moin.de,motorbikecatalog.com,motorradfrage.net,motscroises.fr,mrexcel.com,myinstants.com,namemc.com,natalie.mu,nemzetisport.hu,neoseeker.com,netflixlife.com,newatlas.com,nextchessmove.com,nikkansports.com,nouvelobs.com,oeffnungszeitenbuch.de,omnicalculator.com,onlineradiobox.com,onemileatatime.com,optionsprofitcalculator.com,oraridiapertura24.it,oricon.co.jp,oxfordlearnersdictionaries.com,pakkotoisto.com,perezhilton.com,picrew.me,pinterpoin.com,pons.com,popdaily.com.tw,reisefrage.net,reverso.net,rotowire.com,saita-puls.com,satkurier.pl,scribd.com,singjupost.com,skinmc.net,slideshare.net,sms24.me,songfacts.com,sourceforge.net,sportlerfrage.net,the-crossword-solver.com,thefirearmblog.com,thelayoff.com,thetorquereport.com,thetruthaboutcars.com,thingiverse.com,timeful.app,torontosun.com,toyokeizai.net,travelingformiles.com,trilltrill.jp,tunebat.com,tvtv.ca,tvtv.us,ukaudiomart.com,upgradedhome.com,urbandictionary.com,urldecoder.org,usaudiomart.com,watchdocumentaries.com,weatherzone.com.au,welt.de,whattomine.com,willyweather.*,winfuture.de,winteriscoming.net,word-grabber.com,wordfinderx.com,wordshake.com,worldjournal.com,woxikon.de,wykop.pl,zekamashi.net##+js(trusted-replace-argument, Element.prototype.setAttribute, 1, , condition, '/error-report|new Promise|;await new|:\[?window|&&window,|void 0\]|location\.href|void 0\|\|window|,window,|void 0,window|,window\]|\)\.join\(String\.fromCharCode|adShieldError/')
+9gag.com,adrenaline.com.br,animalia.bio,augustacrime.com,automobile-catalog.com,base64decode.org,buchstaben.com,calculatorsoup.com,chamsko.pl,culturequizz.com,daveockop.com,dictionary.cambridge.org,doviz.com,eponuda.com,euronews.com,fandom.com,freemcserver.net,game8.jp,gamewith.jp,gerbeaud.com,greenwichmeantime.com,hb-nippon.com,higherorlowergame.com,hna.de,imagetotext.info,index.hr,itavisen.no,km77.com,latlong.net,livescience.com,looopings.nl,mamastar.jp,merinfo.se,motorbikecatalog.com,mrexcel.com,myinstants.com,namemc.com,nemzetisport.hu,nikkansports.com,onemileatatime.com,onlineradiobox.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,pakkotoisto.com,ppatour.com,reverso.net,satkurier.pl,scribd.com,skinmc.net,sms24.me,thetorquereport.com,thingiverse.com,timeful.app,tvtv.ca,tvtv.us,urbandictionary.com,urldecoder.org,welt.de,whattomine.com,willyweather.*,wordshake.com,worldjournal.com,wykop.pl##^script[src*="html-load.com"]
+9gag.com,adrenaline.com.br,automobile-catalog.com,calculatorsoup.com,chamsko.pl,culturequizz.com,dictionary.cambridge.org,eponuda.com,euronews.com,fandom.com,game8.jp,gerbeaud.com,gutefrage.net,imagetotext.info,latlong.net,motorbikecatalog.com,myinstants.com,namemc.com,nikkansports.com,onemileatatime.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,satkurier.pl,thetorquereport.com,urbandictionary.com,welt.de,whattomine.com,wordshake.com,wykop.pl##+js(rmnt, script, '/:\[?window,/')
+9gag.com,adrenaline.com.br,automobile-catalog.com,calculatorsoup.com,chamsko.pl,culturequizz.com,dictionary.cambridge.org,eponuda.com,euronews.com,fandom.com,game8.jp,gerbeaud.com,gutefrage.net,imagetotext.info,latlong.net,motorbikecatalog.com,myinstants.com,namemc.com,nikkansports.com,onemileatatime.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,satkurier.pl,thetorquereport.com,urbandictionary.com,welt.de,whattomine.com,wordshake.com,wykop.pl##^script:has-text(/:\[?window,/)
 9gag.com,akinator.com,and-more.co,astro-seek.com,autofrage.net,bab.la,babla.*,badmouth1.com,boardingarea.com,businessua.com,canuckaudiomart.com,collinsdictionary.com,computerfrage.net,dict.cc,dictionnaire.lerobert.com,dictionary.cambridge.org,dnevnik.hr,doviz.com,egitim.net.tr,eurointegration.com.ua,exceljet.net,finanzfrage.net,flatpanelshd.com,football-ukraine.com,footballtransfer.com.ua,footballtransfer.ru,fossbytes.com,freemcserver.net,gadgets360.com,gazetaprawna.pl,gesundheitsfrage.net,gezondnu.nl,girlschannel.net,glianec.com,gutefrage.net,happyinshape.com,helpdeskgeek.com,hoyme.jp,houseandgarden.co,infinityfree.com,issuya.com,iusm.co.kr,lamire.jp,ldoceonline.com,leckerschmecker.me,liveandletsfly.com,logicieleducatif.fr,lootlemon.com,missyusa.com,mamastar.jp,moin.de,motorradfrage.net,motscroises.fr,neoseeker.com,neowin.net,newatlas.com,nextchessmove.com,onlinegdb.com,oxfordlearnersdictionaries.com,palabr.as,perezhilton.com,picrew.me,pinterpoin.com,pons.com,pravda.com.ua,pressian.com,razzball.com,reisefrage.net,reportera.co.kr,rotowire.com,sinemalar.com,singjupost.com,sportanalytic.com,sportlerfrage.net,sportsrec.com,sportsseoul.com,text-compare.com,the-crossword-solver.com,thelayoff.com,torontosun.com,toyokeizai.net,travelingformiles.com,tweaksforgeeks.com,tz.de,ukaudiomart.com,usaudiomart.com,w.grapps.me,watchdocumentaries.com,welt.de,wfmz.com,winfuture.de,worldhistory.org##^script[onload*="error-report.com"]
-9gag.com,akinator.com,aternos.org,automobile-catalog.com,base64decode.org,calculatorsoup.com,chamsko.pl,culturequizz.com,dictionary.cambridge.org,eponuda.com,euronews.com,express.co.uk,fandom.com,gamebanana.com,getnews.jp,hb-nippon.com,imagetotext.info,index.hr,infinitybuilds.gg,latlong.net,mamastar.jp,motorbikecatalog.com,myinstants.com,nlab.itmedia.co.jp,okuyami-information.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,reverso.net,satkurier.pl,scribd.com,sms24.me,unkrillion.io,urldecoder.org,welt.de,worldjournal.com,wykop.pl##+js(ra, onerror, script[id][onerror], asap, quitAfter, 10)
+9gag.com,akinator.com,aternos.org,automobile-catalog.com,base64decode.org,calculatorsoup.com,chamsko.pl,culturequizz.com,dictionary.cambridge.org,eponuda.com,euronews.com,express.co.uk,fandom.com,gamebanana.com,getnews.jp,hb-nippon.com,imagetotext.info,index.hr,infinitybuilds.gg,latlong.net,mamastar.jp,motorbikecatalog.com,myinstants.com,nlab.itmedia.co.jp,okuyami-information.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,procyclingstats.com,reverso.net,satkurier.pl,scribd.com,sms24.me,unkrillion.io,urldecoder.org,welt.de,worldjournal.com,wykop.pl##+js(ra, onerror, script[id][onerror], asap, quitAfter, 10)
 9gag.com,augustacrime.com,base64decode.org,calculatorsoup.com,canuckaudiomart.com,costcoinsider.com,crosswordsolver.com,dict.cc,elnacional.cat,girlschannel.net,itavisen.no,kreuzwortraetsel.de,lettersolver.com,livescience.com,lootlemon.com,merinfo.se,motscroises.fr,mrexcel.com,nemzetisport.hu,oeffnungszeitenbuch.de,oraridiapertura24.it,pinterpoin.com,ppatour.com,rotowire.com,the-crossword-solver.com,tvtv.ca,tvtv.us,ukaudiomart.com,urldecoder.org,watchdocumentaries.com,word-grabber.com,wort-suchen.de##+js(rmnt, script, ()=>eval)
 9gag.com,augustacrime.com,base64decode.org,calculatorsoup.com,canuckaudiomart.com,costcoinsider.com,crosswordsolver.com,dict.cc,elnacional.cat,girlschannel.net,itavisen.no,kreuzwortraetsel.de,livescience.com,lootlemon.com,merinfo.se,motscroises.fr,mrexcel.com,nemzetisport.hu,oeffnungszeitenbuch.de,oraridiapertura24.it,pinterpoin.com,ppatour.com,rotowire.com,the-crossword-solver.com,tvtv.ca,tvtv.us,ukaudiomart.com,urldecoder.org,watchdocumentaries.com,word-grabber.com,wort-suchen.de##^script:has-text(()=>eval)
 9hentai.*###ads
@@ -2952,7 +2952,6 @@ amd.com###slidebox
 amd.online##.am-omega-sale-slot
 amd.online##.animedia-fs-btn--app
 amd.online##.animedia-fs-newsletter
-amd.online##body > .amd-cards-modal-overlay
 ameblo.jp,auone.jp,biblegateway.com,blogmura.com,cpu-monkey.com,deckshop.pro,dic.pixiv.net,gamewith.jp,gruene-zitate.de,jmty.jp,kr-weathernews.com,laposte.net,motor-talk.de,myforecast.com,newser.com,nicovideo.jp,oilprice.com,picks.my,reneweconomy.com.au,signupgenius.com,slickdeals.net,smithsonianmag.com,thefreebieguy.com,worldhistory.org,zerogpt.com##+js(acs, document.createElement, abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=)
 amedias.ru,anibests.ru,anijutsu.ru,animegofans.ru,animesenpai.ru,anistars.ru,jutsubest.ru,kinogo-net.la,softbox.life###wr-bg:style(padding-top: 60px !important; margin-top: unset !important; top: unset !important)
 amedias.ru,kinogo-net.la##.player-section > .player-box ~ div[style*="5px"]
@@ -3929,8 +3928,8 @@ arabnews.com,castanet.net,onmeda.de,tribalfootball.com##.mc_embed_signup
 arabseed.*##+js(aeld, , _0x)
 arabseed.*,liiivideo.com,seeeed.*##+js(acs, Promise, break;case $.)
 arabshentai.com##+js(rmnt, script, wpsp_ad_blocker)
-arabshentai.com,ariversegl.com,asia2tv.com,3dzip.info,boyfuck.me,cgtips.org,cybermania.ws,daozoid.com,dvdgayporn.com,downloadcursos.gratis,dx-tv.com,filmyzones.com,freereadnovel.online,idlixvip.*,javboys.tv,magicgameworld.com,mangacrab.org,medicalstudyzone.com,netfuck.net,onezoo.net,pokopow.com,readingpage.fun,sampledrive.org,shemalegape.net,tojimangas.com,tuktukcinma.com,vercanalesdominicanos.com,ycongnghe.com##+js(no-fetch-if, /googlesyndication|doubleclick/, length:10, {"type": "cors"})
-arabshentai.com,ariversegl.com,asia2tv.com,3dzip.info,boyfuck.me,cgtips.org,cybermania.ws,daozoid.com,dvdgayporn.com,downloadcursos.gratis,dx-tv.com,filmyzones.com,freereadnovel.online,idlixvip.*,javboys.tv,magicgameworld.com,mangacrab.org,medicalstudyzone.com,netfuck.net,onezoo.net,pokopow.com,readingpage.fun,sampledrive.org,shemalegape.net,tojimangas.com,tuktukcinma.com,vercanalesdominicanos.com,ycongnghe.com##+js(no-xhr-if, /googlesyndication|doubleclick/, length:10)
+arabshentai.com,ariversegl.com,asia2tv.com,3dzip.info,boyfuck.me,cgtips.org,cybermania.ws,daozoid.com,dvdgayporn.com,downloadcursos.gratis,dx-tv.com,filmyzones.com,freereadnovel.online,idlixvip.*,javboys.tv,magicgameworld.com,mangacrab.org,medicalstudyzone.com,netfuck.net,onezoo.net,portable4pc.com,sampledrive.org,shemalegape.net,tojimangas.com,tuktukcinma.com,vercanalesdominicanos.com,ycongnghe.com##+js(no-fetch-if, /googlesyndication|doubleclick/, length:10, {"type": "cors"})
+arabshentai.com,ariversegl.com,asia2tv.com,3dzip.info,boyfuck.me,cgtips.org,cybermania.ws,daozoid.com,dvdgayporn.com,downloadcursos.gratis,dx-tv.com,filmyzones.com,freereadnovel.online,idlixvip.*,javboys.tv,magicgameworld.com,mangacrab.org,medicalstudyzone.com,netfuck.net,onezoo.net,portable4pc.com,sampledrive.org,shemalegape.net,tojimangas.com,tuktukcinma.com,vercanalesdominicanos.com,ycongnghe.com##+js(no-xhr-if, /googlesyndication|doubleclick/, length:10)
 arabshentai.com>>,avtub.cx>>,javdo.cc>>,javenglish.cc>>,javhd.*>>,javhdz.*>>,roshy.tv>>,sextb.*>>##+js(set, uas, [])
 arabtimesonline.com,elpasoheraldpost.com,loadthegame.com###check-also-box
 araihelmet.eu##.top-banner
@@ -4495,10 +4494,10 @@ atelierskn.com##body,html:style(overflow: auto !important; position: initial !im
 ateliertuffery.com###pmtv-cookie
 atende.net##.termos_cookie_privacidade, #btn-open-preferencia-cookies
 aternos.org###placement-takeover
-aternos.org##+js(rmnt, script, /\:window\,/)
 aternos.org##.ad-dfp:style(min-height: 0.1485mm !important; height: 0.1485mm !important;)
 aternos.org##.header-center:style(margin-top:-5000px !important;)
 aternos.org##.sidebar:style(width: 1.745px !important; padding: 1px !important)
+aternos.org,procyclingstats.com##+js(rmnt, script, /\:window\,/)
 atg.se##.notice__info-info, .alert--info
 atgames.us##+js(set-local-storage-item, theme:popup-appeared, true)
 atglinks.com##+js(aopr, detectAdBlock)
@@ -5150,7 +5149,7 @@ aylink.co,gitizle.vip,shtms.co##+js(nano-sib)
 aylink.co,gitlink.pro,gitizle.vip,shtms.co##.alternative-ad
 ayobelajarbareng.com,semawur.com##+js(nano-sib, , *, 0)
 ayudatpymes.com,rg.ru,shoutcast.com,thefly.com,zipjob.com##+js(set-cookie, cookie_consent, 1)
-az-online.de,azlyrics.com,base64decode.org,carsized.com,dictionary.cambridge.org,euronews.com,fandom.com,fr.de,gumtree.com,index.hr,izurvive.com,kprofiles.com,nextchessmove.com,oxfordlearnersdictionaries.com,relogioonline.com.br,reneweconomy.com.au,slate.com,spanjevandaag.com,telegraph.co.uk,thenation.com,urldecoder.org,vclock.com##+js(rmnt, script, /HTMLIFrameElement|JSON\[|_contentWindow/, excludes, self.__next)
+az-online.de,azlyrics.com,base64decode.org,carsized.com,dailymail.com,dictionary.cambridge.org,euronews.com,fandom.com,fr.de,gumtree.com,index.hr,izurvive.com,kprofiles.com,nextchessmove.com,oxfordlearnersdictionaries.com,puckpedia.com,relogioonline.com.br,reneweconomy.com.au,slate.com,spanjevandaag.com,telegraph.co.uk,thenation.com,urldecoder.org,vclock.com##+js(rmnt, script, /HTMLIFrameElement|JSON\[|_contentWindow/, excludes, self.__next)
 azaleasdolls.com##[class^="style"]:has-text(Advertisement)
 azaleasdolls.com##td[height="279"]
 azaleasdolls.com##td[width="154"][bgcolor="#FCDCE4"]
@@ -9619,6 +9618,9 @@ clksz.com##:matches-path(/\w{8}/) #link-view > *:not(p:first-child:has(+ a + for
 clksz.com##:matches-path(/\w{8}/) #link-view > form > *:not(div[class=""]:has(#captchaShortlink[style="display: inline-block;"]))
 clksz.com##:matches-path(/\w{8}/) #link-view > form > div[class=""] > *:not(div[class="form-group text-center"]:has(#captchaShortlink:only-child))
 clksz.com##:matches-path(/\w{8}/) #link-view > form > div[class=""] > .form-group > *:not(div[class="form-group text-center"]:has(#captchaShortlink:only-child), button[id][name="submit"].btn-captcha:has(+ script:last-child))
+clksz.com##:matches-path(/\w{8}/) #link-view > form > div[class=""] > .form-group > .form-group > #captchaShortlink > *:not(div:first-child:has(> div:empty:first-child + input[id^="cf-chl-widget-"][type="hidden"][name="cf-turnstile-response"]:last-child))
+clksz.com##:matches-path(/\w{8}/) #link-view > form > div[class=""] > .form-group > .form-group > #captchaShortlink > div > *:not(div:first-child:empty:has(+ input[id^="cf-chl-widget-"][type="hidden"][name="cf-turnstile-response"]:last-child))
+clksz.com##:matches-path(/\w{8}/) #link-view > form > div[class=""] > .form-group > .form-group > #captchaShortlink > div > div > *
 clksz.com##:matches-path(/\w{8}/) #link-view > form > div[class=""] > button > *
 clksz.com##:matches-path(/\w{8}/) #link-view > p > *
 clksz.com##:matches-path(/\w{8}/) .box-main > center > div > button > *
@@ -10089,7 +10091,7 @@ comikey.com##+js(aeld, contextmenu, undefined)
 comingsoon.it###tal
 comingsoon.net,superherohype.com##+js(trusted-suppress-native-method, HTMLScriptElement.prototype.setAttribute, '"data-sdk"', abort, inlineScript)
 comix.*##+js(nosiif, localStorage[)
-comix.li,comix.ws,comix.st##+js(nowoif)
+comix.li,comix.ws,comix.st##+js(nowoif, !comix.)
 comix.li,comix.ws,comix.st##.home-banner
 comix.to##+js(aeld, click, _pop)
 comix.to##+js(json-edit-fetch-response, .result.items.*[?.content*="'+'"], propsToMatch, /comments)
@@ -14579,7 +14581,7 @@ embl.org##.vf-banner
 embtaku.pro##+js(aost, Promise, /isEnable|isOpen/)
 emearecruitment.eu##.ns-type-notice
 emerce.nl##.m-article-info__data-share
-emergetools.com##+js(set-local-storage-item, cookie-consent, false)
+emergetools.com,quantumcanary.org##+js(set-local-storage-item, cookie-consent, false)
 emergingrisks.co.uk##.avia-post-nav
 emergingtechbrew.com##.style__NewsletterCTAWrapper-sc-e26ea068-2
 emergingtechbrew.com##.styles__NewsletterButtonWrapper-sc-1d1d7156-13
@@ -14930,6 +14932,7 @@ erome.com###goTop
 erome.com##+js(acs, $, exo)
 erome.com##+js(aopr, tic)
 erome.com##+js(aopw, tiPopAction)
+erome.com##+js(rmnt, script, adConfig)
 erome.com##.ads
 erome.com##body:style(height: auto !important; overflow: auto !important; overscroll-behavior-y: unset !important)
 eronity.com###wantcookies
@@ -19676,7 +19679,6 @@ grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesy
 grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.social-sharing_sticky
 grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.vertical-video__loader
 grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.vjs-loading-spinner
-grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##div[class*="detail"][class*="video-recommendation"]
 grazia.ru,mentoday.ru,techinsider.ru,thevoicemag.ru##.preview-section .vertical-video__loader
 grazia.ru,mentoday.ru,techinsider.ru,thevoicemag.ru##.preview-section .vertical-video__play-icon-wrapper:style(display: unset !important)
 grdf.fr###ckieBnr_banner
@@ -22421,8 +22423,8 @@ infidrive.net##+js(no-xhr-if, googlesyndication)
 infinitehentai.com##+js(nowoif)
 infiniti.com##.c_128
 infinityblogger.in##+js(acs, eval, replace)
-infinitybuilds.gg##+js(rmnt, script, =String.fromCodePoint)
-infinitybuilds.gg##^script:has-text(=String.fromCodePoint)
+infinitybuilds.gg,minecraftskins.com,unkrillion.io##+js(rmnt, script, '/\;try\{const .{1,3}=.{1,3}\'[a-zA-Z0-9\;]{18500,19200}\'/s')
+infinitybuilds.gg,minecraftskins.com,unkrillion.io##^script:has-text(/\;try\{const .{1,3}=.{1,3}\'[a-zA-Z0-9\;]{18500,19200}\'/s)
 infinityscans.xyz,infinityscans.net,infinityscans.org##+js(nostif, .adv-)
 infinityscans.xyz,infinityscans.net,infinityscans.org##+js(rpnt, script, /  function [a-zA-Z]{1\,2}\([a-zA-Z]{1\,2}\,[a-zA-Z]{1\,2}\).*?\(\)\{return [a-zA-Z]{1\,2}\;\}\;return [a-zA-Z]{1\,2}\(\)\;\}/)
 infinityscans.xyz,infinityscans.net,infinityscans.org##+js(rpnt, script, /\}\)\;\s+\(function\(\)\{var .*?\)\;\}\)\(\)\;\s+\$\(\"\#reportChapte/, }); $("#reportChapte)
@@ -22719,13 +22721,14 @@ interactivemap.app##.sidebar-tabs-panels:style(max-height: 700px !important;)
 interamt.de##.ia-m-cookie-flyout
 intercelestial.com##+js(set, Event.prototype.ctrlKey, true)
 intercelestial.com##+js(set, Event.prototype.isTrusted, false)
+intercelestial.com##+js(set, document.prerendering, true)
 intercelestial.com##+js(trusted-override-element-method, HTMLAnchorElement.prototype.dispatchEvent, 'a[target], a[target][style*="display: none;"]')
 intercelestial.com##+js(trusted-suppress-native-method, EventTarget.prototype.dispatchEvent, click|mousedown|pointerdown|touchstart, prevent)
 intercelestial.com##a[target="_blank"][style*="position"][rel]
 intercelestial.com#@#+js(adjust-setTimeout, '', *, 0.1)
 intercelestial.com,pahe.plus##+js(aeld, /^(?:click|mousedown|mouseup|pointerdown|pointerup|touchstart|touchend)$/, /^function\s*\(\w+\)\s*\{\s*return\s+\w+\(\w+\);?\s*\}$/)
-intercelestial.com,pahe.plus##+js(rmnt, script, /[a-zA-Z0-9]{500}/)
-intercelestial.com,pahe.plus##+js(rmnt, script, /_0x|-0x|0x1|duckduckbot|decodeURIComponent|getAttribute|innerHTML\;|parentNode|removeChild|insertBefore|TextDecoder|Int8Array|\(window\)|contact-form-|isFinite|getResponseHeader|atob|while|charCodeAt|stylesheet|firstChild|ABCDEF|charAt|fromCharCode|\>\>|Math\.floor|break|\]\}return /)
+intercelestial.com,pahe.plus##+js(rmnt, script, /_0x|-0x|0x1|duckduckbot|decodeURIComponent|getAttribute|innerHTML\;|parentNode|removeChild|insertBefore|TextDecoder|Int8Array|\(window\)|contact-form-|isFinite|getResponseHeader|atob|while|charCodeAt|stylesheet|firstChild|GHIJKLMNOPQRSTUVWXYZabcdefg|charAt|fromCharCode|\>\>|Math\.floor|break|\]\}return |fromCodePoint|\.text\=|window\,document/)
+intercelestial.com,pahe.plus##+js(rmnt, style, /[^\{]{2000\,}/s)
 intercelestial.com,pahe.plus##+js(set, document.onclick, null)
 intercelestial.com,pahe.plus##+js(set, document.onmousedown, null)
 intercelestial.com,pahe.plus##+js(set, onclick, null)
@@ -22747,8 +22750,6 @@ intercelestial.com,pahe.plus##+js(trusted-suppress-native-method, PointerEvent, 
 intercelestial.com,pahe.plus##+js(trusted-suppress-native-method, Range.prototype.createContextualFragment, /<[Aa][Rr][Ee][Aa]\b/, abort)
 intercelestial.com,pahe.plus##+js(trusted-suppress-native-method, atob, /^[\s\S]{20000\,}$/, abort)
 intercelestial.com,pahe.plus##^meta[name]
-intercelestial.com,pahe.plus##^script:has-text(/window\.__(?:s[a-z0-9]*|p[0-9]+)=/)
-intercelestial.com,pahe.plus##^style:has-text(/[a-zA-Z0-9\.]{500,}/)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##* > style:first-child + template + style + div[style*="position"]
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##*:has(> style:first-child:has-text(all:initial))
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(aost, Object.prototype.stage, /./)
@@ -22758,7 +22759,10 @@ intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la#
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.prepend, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.replaceChildren, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode Element.prototype.attachShadow)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.replaceWith, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, CSSStyleSheet.prototype.replaceSync)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Document.parseHTMLUnsafe)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Document.prototype.createElement)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Document.prototype.createElementNS)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Element.prototype.attachShadow)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Element.prototype.setHTMLUnsafe)
@@ -22766,8 +22770,11 @@ intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la#
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.insertBefore, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode Element.prototype.attachShadow)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.insertBefore, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.replaceChild, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, CSSStyleSheet.prototype.replaceSync, /position:/, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.parseHTMLUnsafe, /^/, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.adoptNode, /^/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.createElement, /^\w+-/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.createElementNS, |/^\w+-/, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.write, /<[Tt][Ee][Mm][Pp][Ll][Aa][Tt][Ee]\s*$/, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.write, /[Ss][Hh][Aa][Dd][Oo][Ww][Rr][Oo][Oo][Tt]/, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.write, |/[Ss][Hh][Aa][Dd][Oo][Ww][Rr][Oo][Oo][Tt]/, abort)
@@ -22788,14 +22795,17 @@ intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la#
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.appendChild, /^ov$/, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.insertBefore, /^ov$/, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.replaceChild, /^ov$/, abort)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Object.create, null, abort, /^stackDepth:\d+(?:\t [^\t]*(?:injectedScript|inlineScript)[^\t]*)*(?:\t https?:\/\/[^\t ]+\/script\.min\.js[^\t ]*)+$/)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Object.setPrototypeOf, |null, abort, /^stackDepth:\d+(?:\t [^\t]*(?:injectedScript|inlineScript)[^\t]*)*(?:\t https?:\/\/[^\t ]+\/script\.min\.js[^\t ]*)+$/)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Reflect.setPrototypeOf, |null, abort, /^stackDepth:\d+(?:\t [^\t]*(?:injectedScript|inlineScript)[^\t]*)*(?:\t https?:\/\/[^\t ]+\/script\.min\.js[^\t ]*)+$/)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Object.create, null, abort, /^stackDepth:\d+(?:\t [^\t]*(?:injectedScript|inlineScript)[^\t]*)*\t (?:[^\t .]*[<\/] )?https?:\/\/[^\t ]+\/script\.min\.js[^\t]*(?:\t [^\t]*\/script\.min\.js[^\t]*)*$/)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Object.setPrototypeOf, |null, abort, /^stackDepth:\d+(?:\t [^\t]*(?:injectedScript|inlineScript)[^\t]*)*\t (?:[^\t .]*[<\/] )?https?:\/\/[^\t ]+\/script\.min\.js[^\t]*(?:\t [^\t]*\/script\.min\.js[^\t]*)*$/)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Reflect.setPrototypeOf, |null, abort, /^stackDepth:\d+(?:\t [^\t]*(?:injectedScript|inlineScript)[^\t]*)*\t (?:[^\t .]*[<\/] )?https?:\/\/[^\t ]+\/script\.min\.js[^\t]*(?:\t [^\t]*\/script\.min\.js[^\t]*)*$/)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, URL.createObjectURL, /^/, abort)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##:xpath('//*[contains(local-name(),"-")][@class][not(@id)][contains(@style,"z-index")]')
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body > :not([id]):not([class]):has(> style:first-child)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body:style(overflow: auto !important)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html *:matches-attr(/^data-(?!hcaptcha)[0-9a-z]{8,}-[a-z]+$/):remove()
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html *:not(iframe)[class]:not([id])[style*="z-index:"][style*="position:"]:not(:has(iframe))
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html :is(dialog, [popover], object, embed)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html :not(:defined)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > :not(head):not(body)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html iframe:not([src^="https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/"][sandbox][style="border: medium; overflow: hidden; width: 300px; height: 65px; max-width: 100%;"]:not([srcdoc], [referrerpolicy]), [src^="https://newassets.hcaptcha.com/captcha/v"][title]:not([srcdoc], [referrerpolicy]))
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html:style(overflow: auto !important)
@@ -24839,7 +24849,6 @@ knewz.com###forms-block_ee1e843a9348070a466c6e3f908c9703
 knewz.com,politico.eu,revolvermag.com##.social-items
 kniga-online.com##.side-box.tabs-box
 knigavuhe.org##.right_panel > .index_social_block ~ .index_social_block
-knigavuhe.org##.type_recreativ
 knigogid.ru##.b-cookie
 knijky.ru##.region-content > #block-system-main ~ .block
 knime.com##.cookie-modal
@@ -25425,7 +25434,7 @@ lackofimagination.org##.listmonk-form
 lacnews24.it###overlay_pri, #box1
 lacolon.com##.gf_form_mail_wrapper
 lacompagnie.com###cnil-layer
-lacrima.jp,ladkibahin.com,ladypopularblog.com,lampungkerja.com,lascelebrite.com,latinatemptation.com,latinlucha.es,law101.org.za,lawweekcolorado.com,lawyercontact.us,learnchannel-tv.com,learnodo-newtonic.com,learnospot.com,lebois-racing.com,lecanalauditif.ca,lectormh.com,j5z.xyz,leeapk.com,leechyscripts.net,legendaryrttextures.com,legionscans.com,lendrive.web.id,letrasgratis.com.ar,levismodding.co.uk,lgcnews.com,lglbmm.com,librasol.com.br,liddread.com,limontorrents.com,linkz.*,linuxexplain.com,literarysomnia.com,littlepandatranslations.com,livefootballempire.com,locurainformaticadigital.com,logofootball.net,lookism.me,lovingsiren.com,ltpcalculator.in,luchaonline.com,luciferdonghua.in,lucrebem.com.br,lycee-maroc.com##+js(noeval-if, /chp_?ad/)
+lacrima.jp,ladkibahin.com,ladypopularblog.com,lampungkerja.com,lascelebrite.com,latinatemptation.com,latinlucha.es,law101.org.za,lawweekcolorado.com,lawyercontact.us,learnchannel-tv.com,learnodo-newtonic.com,learnospot.com,lebois-racing.com,lecanalauditif.ca,lectormh.com,j5z.xyz,leeapk.com,leechyscripts.net,legendaryrttextures.com,legionscans.com,lendrive.web.id,letrasgratis.com.ar,levismodding.co.uk,lgcnews.com,lglbmm.com,librasol.com.br,liddread.com,limontorrents.com,linkz.*,linuxexplain.com,literarysomnia.com,littlepandatranslations.com,livefootballempire.com,loanbixby.com,locurainformaticadigital.com,logofootball.net,lookism.me,lovingsiren.com,ltpcalculator.in,luchaonline.com,luciferdonghua.in,lucrebem.com.br,lycee-maroc.com##+js(noeval-if, /chp_?ad/)
 lacronacadiravenna.it,livesicilia.it,portoravennanews.com,sportoutdoor.tv,ubitennis.com##.condividi
 lacsiboltja.hu###uzeno
 lactalisfoodservice.es##.LSSI
@@ -25812,13 +25821,8 @@ ledluxor.com##.noty_cont, .noty_bar
 ledojomanga.com##.btns-partage
 leds-boutique.fr###event_banner
 leeapk.com###ad-link
-leeapk.com##+js(acs, document.querySelectorAll, localStorage)
-leeapk.com##+js(aeld, click, window.open)
-leeapk.com##+js(aeld, scroll, start)
-leeapk.com##+js(nostif, start)
+leeapk.com##+js(acs, EventTarget.prototype.addEventListener, .offsetHeight === 0)
 leeapk.com##+js(nowoif)
-leeapk.com##+js(rmnt, script, /adblock|abd|bait|openPopup/i)
-leeapk.com##+js(rmnt, script, inner.innerHTML)
 leeapk.com##+js(set, __lxCfg.global_links, '')
 leeb-milch.at##+js(set-cookie, leeb-aut-cookie-categories, essential)
 leech360.com###cookie-required
@@ -26644,12 +26648,9 @@ livejournal.com##.aentry-interaction-bar__share
 livejournal.com##.b-fader
 livejournal.com##.cat-widget__card-wrap--selfpromo
 livejournal.com##.customPinterestHoverSaveButton
-livejournal.com##.layout__rail
 livejournal.com##.post-card--selfpromo
 livejournal.com##.rb-footer__social
 livejournal.com##.rb-notices
-livejournal.com##.rb-post__after-banner
-livejournal.com##.rb-post__aside-banner
 livejournal.com##.s-ljvideo
 livejournal.com##.stories__promo
 livejournal.com##[aria-label="Поделиться"]
@@ -26659,15 +26660,9 @@ livejournal.com##[data-rd-type="rd-post-view-social"]
 livejournal.com##[medius-subscribe]
 livejournal.com##article[class*="entryunit--feedpromo"]
 livejournal.com##article[id^="b-friendstimes-item-ad-"]
-livejournal.com##div[class$="_banner"]
 livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
-livejournal.com##div[class*="_ad "][class$="_ad"]
-livejournal.com##div[class*="_ad "][class*="vertical"]
-livejournal.com##div[class*="_billboard"]
-livejournal.com##div[data-ad-anchor]
 livejournal.com##div[lj-widget-promo]
 livejournal.com##div[ng-if="popupCtrl.shouldShow"]
-livejournal.com##div[style^="--ad-groove"]
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##+js(abort-on-property-read, Object.prototype._getBanner)
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##.b-discoverytimes-wrapper
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##.main-footer__apps
@@ -30177,7 +30172,8 @@ music.apple.com##+js(aeld, contextmenu)
 music.apple.com##body:style(cursor:auto!important)
 music.j-total.net##.main > p:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -khtml-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important; -webkit-tap-highlight-color: revert !important; cursor: revert !important;)
 music.yandex.*##+js(prevent-addEventListener, wheel, shadowParent)
-music.yandex.ru,music.yandex.*##body > [data-floating-ui-portal][id^="_r_2"]:style(display: none !important)
+music.yandex.ru,music.yandex.*##body > [data-floating-ui-portal]:has(div[class*="VideoAd_root_"]):style(display: none !important)
+music.yandex.ru,music.yandex.*##body > [data-floating-ui-portal]:has(header[class^="PaywallModal_header_"]):style(display: none !important)
 music.yandex.ru,music.yandex.*##section[aria-label="Баннер"]
 music.yandex.ru,music.yandex.*##section[class^="PlayerBarDesktopWithBackgroundProgressBar_root_"]:not([style])
 music.youtube.com##+js(json-prune, playerResponse.messages.[].youThereRenderer messages.[].youThereRenderer)
@@ -35483,6 +35479,7 @@ portofrotterdam.com##.block-por-cookies
 porttechnology.org##.elementor-popup-modal
 portu.cz###cookiescontent
 portuguesemask.com##.bl-section[data-bl-name*="cookies"]
+portwatch-vi.xyz##.hero-copy > div:has(> div > a[rel~="sponsored"])
 portwatch-vi.xyz##main > section.wrap.section:not([id]):has(a[rel~="sponsored"])
 portwell.com.tw##.ui-dialog[aria-describedby="dialog-confirm"], .ui-widget-overlay
 posao.ba###posaoba-footer + div + div
@@ -35649,7 +35646,6 @@ pravda.ru##.cookie-container
 pravda.ru##.social-desktop
 pravdatutnews.com##.footer-sma
 pravdatutnews.com##.header-sma
-pravilamag.ru#?#.detail-page__article:-abp-has(> div .wrap--ad-bg)
 pravo.ru##.advert
 pravo.ru##.bottom_banner
 pravo.ru##iframe[src*="storage.pravo.ru/file/banner/"]
@@ -35865,6 +35861,7 @@ procrackerz.org##.onp-sl-content:style(display: block !important;)
 procurator.com##py-anonymous-consent-management
 procycles43.fr###divacacher
 procyclingstats.com##.desktop-ad
+procyclingstats.com##^script:has-text(:window,)
 procyclingstats.com##body > div:not([id]):not([class])
 prod-tv.wp.pl,tv.wp.pl##+js(set-local-storage-item, WPadbd, $remove$)
 prod-tv.wp.pl,tv.wp.pl##div:has(> div:first-child > div:first-child > div:first-child > div:first-child + div:last-child > span > span:only-child:has-text(/^REKLAMA$/))
@@ -36895,7 +36892,6 @@ rbc.ru##article .tabs-content-wrapper:style(margin-bottom: 0 !important)
 rbc.ru##article > .gutter-b:last-child:style(padding-bottom: 0 !important)
 rbc.ru##body > [data-yandex-name="blockad_click"]
 rbc.ru##div[data-name="Oprosso"]
-rbc.ru##video:remove-attr(autoplay)
 rbc.ru#?#.headline-4-short:-abp-contains(Поделиться)
 rbc.ru#?#.l-col-right .half:-abp-has(> .js-intresting)
 rbc.ru#?#[data-metronome-unit="article"] > .card-wrapper:-abp-has(> p > strong > a[href^="https://t.me/"])
@@ -40771,12 +40767,7 @@ sovetromantica.com##.mainContainer:style(padding-top: 0 !important)
 sovetromantica.com##.working_button
 sovkusom.ru##[id^="essbsocialfanscounterwidget"]
 sovsekretno.ru##.social_button
-sovsport.ru##[aria-label="Бонусы и фрибеты"]
-sovsport.ru##[aria-labelledby*="betting"]
-sovsport.ru##[data-bookmakers-rating]
-sovsport.ru##a[class*="_btn"][target="_blank"][style*="--button-bg:"]
 sovsport.ru##div[class*="_footer-social"]
-sovsport.ru##div[class*="_mainPageContainer"] div[class*="_colLeft"] > [data-bookmakers-rating] ~ section
 sovsport.ru##div[class^="share-popover"]
 sovsport.ru##div[class^="social-media-buttons-module"]
 soxprospects.com##.auto-style228
@@ -41314,6 +41305,9 @@ sreality.cz##div[data-e2e="leaderboard-container"]
 sreality.cz##div[data-e2e="middle-container"]
 srf.nu##+js(set-cookie, CookieConsent, necessary)
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(prevent-fetch, /\/i\/[0-9a-f]{8}\/[0-9a-f]{10}|\/api\/v1\/|[?&]ver=[0-9a-z]{6}\.[0-9a-f]{8}/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, CSSStyleSheet.prototype.insertRule, /z-index:/, abort)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, CSSStyleSheet.prototype.replace, /position:/, abort)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, CustomElementRegistry.prototype.define, /^/, abort, /\/script\.min\.js/)
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.after, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.append, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.before, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
@@ -41324,6 +41318,7 @@ srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.appendChild, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.insertBefore, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.replaceChild, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html *:not(iframe):not(:has(iframe[src*="captcha"], iframe[src^="https://challenges.cloudflare.com/"])):matches-css(z-index: /^\d{5,}$/)
 srnnews.com##.followBox
 srnsk.ru##.stream-item
 srt.am##+js(aopr, RunAds)
@@ -46363,8 +46358,6 @@ universo.cl##.entry__social
 unixhow.com##+js(acs, eval, isNaN)
 unizg.hr###cms_area_admin_bar
 unknowncheats.me##+js(aeld, DOMContentLoaded, style.display)
-unkrillion.io##+js(rmnt, script, \.replace\(new RegExp\()
-unkrillion.io##^script:has-text(\.replace\(new RegExp\()
 unlimitedfiles.xyz##+js(acs, console.log, document.referer)
 unlimitedfiles.xyz##+js(nowoif)
 unn.ua##.social_root__H2cRW
@@ -46865,8 +46858,6 @@ variety.com##+js(href-sanitizer, a[href^="https://clicks.trx-hub.com/"][href*="b
 variety.com##+js(rmnt, script, admbenefits)
 variety.com##.admz
 variety.com##^html > head > link[rel="canonical"]:not([href*="/video/"]):upward(1) > script[src*="connatix"]
-varlamov.me##.bnr
-varlamov.me##.varlamovBanner
 varma.fi##+js(set-cookie, varmafi_mandatory, true)
 varma.fi##.ng-scope[ng-controller="CookieCtrl"]
 vas.com.pl##body > div:not([id]):not([class])
@@ -47717,7 +47708,6 @@ vk.com,vk.ru##div[role="feed"] > article > div:not([data-post-id]) > section
 vk.com,vk.ru##html[href-sanitizer] a[href*="/away.php?"][href*="to=http"]:style(pointer-events: none !important)
 vk.com,vk.ru##section[class*="RightBlockLayout__group"]
 vk.com,vk.ru##section[class*="vkitRecommendationBlock_"]
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 vk.com,vk.ru,vkvideo.ru###notifiers_wrap
 vk.com,vk.ru,vkvideo.ru###old_browser_wrap
 vk.com,vk.ru,vkvideo.ru##+js(href-sanitizer, a[href*="/away.php?"], ?to -uricomponent)
@@ -48675,7 +48665,7 @@ webtoon.xyz###adult_modal
 webtoon.xyz##+js(nowoif, _blank)
 webtoon.xyz##+js(rmnt, script, /popunder/i)
 webtoons.com###_dimForPopup
-webtoons.com##.ly_wrap
+webtoons.com##.ly_wrap:has(.ly_adult)
 webtoons.com##body:style(overflow:auto !important)
 webtor.io##+js(nowoif)
 webtor.io##.alerts
@@ -50650,7 +50640,6 @@ ya.ru##.mini-suggest__additional
 ya.ru##.new-year-promo
 ya.ru##.plus-link_inactive
 ya.ru##.reasoning-section
-ya.ru##.rythm-feed-ssr
 ya.ru##.tooltip_theme_services
 ya.ru##.tooltip_theme_services-angle.popup2_direction_right-top
 ya.ru##a[class*="doodle-link"]
@@ -50770,6 +50759,7 @@ yambits.co.uk##+js(set-cookie, acceptcookies, no, , reload, 1)
 yamibo.com##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
 yamibo.com##+js(aeld, /contextmenu|selectstart|select|copy|dragstart/)
 yamibuy.com##.cookie
+yandex.*##.content-feed-ssr
 yandex.*#@#+js(aopr, Object.prototype.renderDirect):matches-path(/\/(?:weather\/|pogoda\/|hava\/)/)
 yandex.by,yandex.com,yandex.kz,yandex.ru,yandex.uz##.CbirPanel-OboardingDrag
 yandex.by,yandex.com,yandex.kz,yandex.ru,yandex.uz##.MMUnauthPopup
@@ -51196,7 +51186,6 @@ yummy-ani.me,yummyani.me##.player-alert-container
 yummy-ani.me,yummyani.me##aside .ban_ner
 yummy-ani.me,yummyani.me##aside > #recommends
 yummy-ani.me,yummyani.me##footer > .container > .one-block:first-child
-yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
 yumstories.com##+js(aopr, document.dispatchEvent)
 yunexpress.com##.Cookie-wrapper
 yunjiema.top##+js(rmnt, script, adb)
